@@ -14,9 +14,9 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <nav className="flex items-center justify-between h-16">
           <Link to="/" className="flex items-center gap-2">
-            <span className="w-8 h-8 rounded-lg bg-gradient-to-br p-6 from-orange-500 to-orange-600 flex items-center justify-center text-black font-bold">
-              Adasa
-            </span>
+            <div className="w-10 h-10">
+              <img src="/logo.png" alt="Logo" className="w-100" />
+            </div>
             <div>
               <div className="text-white font-bold text-lg">عدسة</div>
               <div className="text-[#C06909] font-bold text-md">

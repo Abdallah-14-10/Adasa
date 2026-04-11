@@ -78,8 +78,8 @@ export default function Footer() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-sm text-neutral-600">
               © 2026 عدسة. صنع بكل{" "}
-              <strong className="text-orange-500">Ahmed Magdy</strong> جميع
-              الحقوق محفوظة.
+              <strong className="text-orange-500">❤️</strong> جميع الحقوق
+              محفوظة.
             </p>
 
             <div className="flex gap-6">
