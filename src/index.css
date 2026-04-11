@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer components {
+  .btn-primary {
+    @apply px-6 py-3 rounded-xl bg-gradient-to-r from-orange-500 to-orange-600 text-white font-semibold hover:from-orange-600 hover:to-orange-700 transition-all duration-300;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 rounded-xl bg-[#161616] text-white font-medium border border-[#262626] hover:border-orange-500/40 hover:bg-[#1c1c1c] transition-all duration-300;
+  }
+
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl;
+  }
+
+  .section-label {
+    @apply text-sm font-semibold text-orange-500 inline-flex items-center gap-2;
+  }
+
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold leading-tight;
+  }
+
+  .section-subtitle {
+    @apply text-base md:text-lg text-neutral-400 leading-relaxed;
+  }
+
+  .card {
+    @apply bg-[#161616] rounded-2xl border border-[#262626] transition-all duration-500 hover:border-orange-500/30;
+  }
+   .input-dark {
+    @apply 
+      bg-[#161616]
+      text-white
+      border
+      border-[#262626]
+      rounded-xl
+      placeholder:text-neutral-500
+      focus:outline-none
+      focus:border-orange-500
+      transition-all
+      duration-300;
+  }
+}
+
+
+
+
+
+
+
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-gradient-to-r from-orange-500 to-yellow-500 bg-clip-text text-transparent;
+  }
+}
